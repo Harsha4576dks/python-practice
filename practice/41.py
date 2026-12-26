@@ -1,17 +1,15 @@
 def array():
-
     numbers = [1, 12, -5, -6, 50, 3]
     k = 4
 
-    max_window = sum(numbers[:k])
-    max_number = max_window
+    window_sum = sum(numbers[:k])
+    max_sum = window_sum
 
     for i in range(k, len(numbers)):
+        window_sum = window_sum - numbers[i - k] + numbers[i]
+        max_sum = max(max_sum, window_sum)
 
-        max_window = max_window - numbers[i - k] + numbers[i]
-        maxi = max(max_window, max_number)
-        
+    print(max_sum / k)
 
-    print(maxi / k)
 
 array()
