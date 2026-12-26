@@ -1,10 +1,7 @@
 def reverse():
+    numbers = [1, 2, 3, 4, 5]
 
-    numbers = [1,2,3,4,5]
-
-    for num in numbers:
-        num = numbers[::-1]
-
-    print(num)
+    for i in range(len(numbers) -1, -1, -1):
+        print(numbers[i])
 
 reverse()
