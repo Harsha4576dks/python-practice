@@ -11,5 +11,4 @@ def pointers():
 
     print(numbers)
 
-
 pointers()

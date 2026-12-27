@@ -11,5 +11,4 @@ def array():
 
     print(max_sum / k)
 
-
 array()
